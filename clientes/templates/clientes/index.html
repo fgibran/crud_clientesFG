@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang = "es">
+    <head>
+        <meta charset = "UTF-8">
+        <title>Empleos: Tu sitio para encontrar empleo en Veracruz</title>
+        <link rel = "stylesheet" href = "estilos.css">  
+        <link rel = "stylesheet" href= "boxicons.min.css">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+
+
+    </head>
+    <body>
+    <header >    
+        <a href="#" class="logo"> EmpleoVer </a>
+        <div class="menu">
+            <a href="#home">Inicio</a>
+            <a href="#empresas">Empresas</a>
+            <a href="#vacantes">Vacantes</a>
+            <a href="#" class="contacto">Contacto</a>
+            
+        </div>
+        <div class="menu2">
+            <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+            <a href="#"><i class='bx bxl-facebook-square'></i></a>
+            <div class="bx bx-menu" id="menu-icon"></div>
+        </div>
+
+        </div>
+    </header>
+
+         <section class="hero" id="home">
+            <div class = "hero-text">
+                <h5 id ="typed"></h5>
+                <h1> Tu próximo empleo </h1>
+                <p> Descubre oportunidades de empleo en Veracruz <br> Conoce
+                   que empresas están contratando ahora mismo
+                </p>
+                <a href="#" class="btn"> Crea tu cuenta </a>
+            </div>
+        </section>
+        <section class="columnas" id="empresas">
+            <div  class="col-content">
+                <div data-aos="zoom-in-up" class="row">
+                    <div class="row-img">
+                        <img src="img/microsoft.png" alt="Microsoft"> 
+                    </div>
+                    <h4>Empresas más buscadas</h4>
+                </div>
+            
+                <div data-aos="zoom-in-down" class="row">
+                    <div class="row-img">
+                        <img src="img/mercadona.png" alt="Mercadona"> 
+                    </div>
+                    <h4>Empresas con más ofertas</h4>
+                </div>
+
+                <div data-aos="zoom-in-left" class="row">
+                    <div class="row-img">
+                        <img src="img/edificio.jpg" alt="Mercadona"> 
+                    </div>
+                    <h4>Empresas con más ofertas</h4>
+                </div>
+
+
+            </div>
+
+        </section>
+
+        <section class="aviso" id="vacantes">
+            <div data-aos="flip-left" class = "aviso-img">
+                <img src="img/empresario.jpg" alt="Empresarios">
+            </div>
+            <div class = "aviso-text">
+                <h5> Recluta a tus mejores empleados </h5>
+                <h2> Publica tus vacantes </h2>
+                <p> Publica tus vacantes y encuentra a los mejores candidatos para tu empresa.
+                 </p> 
+                 <a href="#" class="btn"> Publica tu vacante </a>  
+            </div>
+        </section>
+
+        <section>
+            <div class="categorias">
+            <!-- Slider main container -->
+            <div class="swiper">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+                <!-- Slides -->
+                <div class="swiper-slide">
+                    <article class="categoria-empleo">
+                        <img class = "cat-empleo-imagen" src="img/img_cat_empleo.jpg">
+                        <div class="categoria-empleo-content">
+                            <h3> Tecnología</h3>
+                            <p> Desarrollo de software, sistemas, datos e inteligencia artificial</p>
+                            <a href="" class="categoria-empleo-link">Explorar vacantes</a>
+                        </div>
+                    </article>
+                </div>
+                <div class="swiper-slide">Slide 2</div>
+                <div class="swiper-slide">Slide 3</div>
+                ...
+            </div>
+            <!-- If we need pagination -->
+            <div class="swiper-pagination"></div>
+
+            <!-- If we need navigation buttons -->
+           
+
+            <!-- If we need scrollbar -->
+            <div class="swiper-scrollbar"></div>
+            </div>
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+        </div>
+        </section>
+
+    </body>
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</html>
