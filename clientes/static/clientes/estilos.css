@@ -1,0 +1,312 @@
+* {
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Valley';
+    src: url(fonts/valley_bold.ttf);
+    font-style: normal;
+    font-weight: bold;
+}
+
+@font-face {
+    font-family: 'Valley';
+    src: url(fonts/valley_medium.ttf);
+    font-style: normal;
+    font-weight: 300;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header{
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 100;
+    background:transparent;
+    padding: 30px 15px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: .50s ease all;
+}
+
+header.sticky{
+    padding: 8px 15%;
+    backdrop-filter: blur(35px);
+}
+
+nav {
+    background-color: #1f2937;
+    padding: 18px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    color: #d1d5db;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 20px;
+    margin: 15px 20px;
+}
+
+.menu a:hover {
+    color: rgb(192, 68, 68);
+    border-bottom: 2px dashed rgb(48, 202, 37);
+   
+}
+
+.menu2 {
+    display: flex;
+    align-items: center;
+}
+
+#menu-icon {
+    font-size: 30px;
+    color: #d1d5db;
+    cursor: pointer;
+    display: none;
+    z-index: 1001;
+}
+
+section {
+    padding : 70px 15% 60px;
+    /*
+    padding: 70px; aplica a los 4 lados
+    padding: 70px 15%; aplica 70px arriba y abajo, 15% a los lados
+    */
+}
+
+.hero {
+    width: 100%;
+    height: 100vh;
+
+    /*background: #555;*/
+    /* background: linear-gradient(to left, 
+        #8929ad,
+        #436aac,
+        #43b7b8
+    );*/
+    /* background: url(img/imagen_empleo.jpg); */
+    background: linear-gradient(to left, 
+        rgba(137,41,73,0.6),
+        rgba(67,106,172,0.6),
+        rgba(67,183,184,0.6)
+    ), url(img/imagen_empleo.jpg);
+    background-size: cover;
+    background-position:  center;
+
+    display: flex; /* al no indicar la dirección, por defecto es horizontal */
+    justify-content: flex-start;     /* alinea el eje principal */
+    align-items: center; /* alinea el eje transversal */
+}
+
+.hero-text h1 {
+    font-family: 'Valley';
+    font-weight: bold;
+    font-size: 5rem;
+}
+
+.hero-text p {
+    font-family: 'Valley';
+    font-weight: 300;
+    font-size: 1.5rem;
+}
+
+.hero-text h5 {
+   font-family: 'Valley';
+    font-weight: 300;
+    font-size: 18px; 
+    text-transform: uppercase;
+    letter-spacing: 6px;
+}
+
+.btn {
+    display:inline-block;
+    padding: 15px 40px;
+    background: #8929ad;
+    color: white;
+    border: 2px solid transparent;
+    font-size: 15px;
+    transition: .50s ease all;
+}
+
+.btn:hover {
+    background: transparent;
+    color: #8929ad;
+    border: 2px solid #8929ad;
+    transform: translateX(10px);
+}
+
+.col-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 3rem;
+    align-items: center;
+    text-align: center;
+}
+
+.row-img {
+    width: 230px;
+    height: 200px;
+    overflow: hidden;
+    margin: 0 auto;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.row-img img {
+    width: 100%;
+    transition: 0.7s ease transform;
+}
+
+.row-img img:hover {
+    transform: scale(1.2);
+}
+
+.col-content h4{
+  font-size: 17px;
+  font-weight: 500;
+  cursor: pointer;  
+}
+
+.col-content h4:hover {
+    color: #8929ad;
+}
+
+.aviso {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    gap: 9rem;
+}
+
+.aviso-img img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.aviso-text h5{
+    font-size: 22px;
+    font-weight: 600;
+    color:#8929ad;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    margin-bottom: 20px;
+}
+
+.aviso-text h2 {
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: 6px;
+    margin-bottom: 25px;
+}
+
+.aviso-text p {
+    font-size: 18px;
+    line-height: 30px;
+    color: #6b7280;
+    margin-bottom: 35px;
+}   
+
+
+.categorias{
+    position: relative;
+    padding: 0 50px;
+}
+
+
+
+.swiper {
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+}
+
+.categoria-empleo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border: 0px solid #1f2937;
+    border-radius: 16px;
+    overflow: hidden;
+    height: 100%;
+    
+}
+
+.cat-empleo-imagen {
+    width: 500px;
+    height: 300px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.categoria-empleo-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    flex: 1;
+    min-width: 0;
+}
+
+.categoria-empleo-content a {
+    text-decoration: none;
+    color: #8929ad;
+}
+
+@media (max-width: 960px) {
+    #menu-icon {
+        display: block;
+    }
+    .menu {
+        position: absolute;
+        display: flex;
+        flex-direction: column;
+        background: #000;
+        width: 100%;
+        height: 100vh;
+        top: 0;
+        bottom: 0;
+        right: 0;
+        left: 100%;
+        padding: 40px 60px;
+        transition: 0.5s ease all;
+    }
+    .menu a {
+        font-size: 2.2rem;
+    }
+    .menu.open {
+        left: 0;
+    }
+    section {
+        padding: 45px 5%;
+    }
+    header.sticky {
+        padding: 7px 5%;
+    }
+    .aviso {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+}
