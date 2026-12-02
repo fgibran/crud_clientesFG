@@ -5,7 +5,7 @@
         <title>Empleos: Tu sitio para encontrar empleo en Veracruz</title>
         {% load static %}
         <link rel = "stylesheet" href = "{% static 'clientes/estilos.css' %}">  
-        <link rel = "stylesheet" href= "{% static 'boxicons.min.css' %}">
+        <link rel = "stylesheet" href= "{% static 'clientes/boxicons.min.css' %}">
         <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
         <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
 
@@ -44,7 +44,7 @@
             <div  class="col-content">
                 <div data-aos="zoom-in-up" class="row">
                     <div class="row-img">
-                        <img src="img/microsoft.png" alt="Microsoft"> 
+                        <img src="{% static 'clientes/img/microsoft.png' %}" alt="Microsoft"> 
                     </div>
                     <h4>Empresas más buscadas</h4>
                 </div>
@@ -119,7 +119,7 @@
     </body>
     <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
-    <script src="{% static 'js/script.js' %}"></script>
+    <script src="{% static 'clientes/js/script.js' %}"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
         AOS.init();
